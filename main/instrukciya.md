@@ -1,41 +1,125 @@
 ---
-description: Оформляя подписку, вы соглашаетесь со всей информацией на сайте.
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # 📙ИНСТРУКЦИЯ📙
 
-{% tabs %}
-{% tab title="Что за КВН?" %}
-КВН — это мои личные серверы. Я их не продаю, а предоставляю только в виде бонуса за подписку на мой [<mark style="color:blue;">Boosty.</mark>](https://boosty.to/embro)
+### АКТУАЛЬНЫЙ САЙТ - [https://kvn-wiki.com/](https://kvn-wiki.com/)
 
-Я создал свои сервера после того, как перепробовал множество платных сервисов и понял, что ни один из них не может удовлетворить мои потребности.
-{% endtab %}
+### АКТУАЛЬНЫЙ САЙТ - [https://kvn-wiki.com/](https://kvn-wiki.com/)
 
-{% tab title="Подписки?" %}
-Чем выше уровень подписки (спонсорства), тем больше бонусов!
+### АКТУАЛЬНЫЙ САЙТ - [https://kvn-wiki.com/](https://kvn-wiki.com/)
 
-С возможностями разных уровней подписки можете ознакомиться [здесь](https://embro.gitbook.io/info/main/raspredelenie-klyuchei-dlya-urovnei-sponsorstva).<br>
-{% endtab %}
 
-{% tab title="Блочат мобильный интернет?" %}
-КВН умеет обходить шатдауны (отключения моб. интернета).  [Подробнее](https://embro.gitbook.io/info/main/anti-shatdaun-obkhod-otklyuchenii-mob.-interneta).
-{% endtab %}
 
-{% tab title="Различия серверов" %}
-Серверы делятся на 💎 Премиум, 🛡️ Базовые и 🆓 [Бесплатные](https://t.me/freekvn).
 
-Все серверы без ограничений скорости и трафика!&#x20;
 
-Ограничение есть только на устройства - 1 отдельный ключ на 1 устройство.
 
-\
-🛡️ Базовые ключи и сабки действуют пол года с момента получения независимо от наличия подписки.
 
-💎 Премиум ключи и сабки работают только при наличии активной подписки соответствующего уровня. (от 👑 Великого спонсора и выше).
-{% endtab %}
-{% endtabs %}
 
-## Пошаговая инструкция
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Пункты НЕ пропускать. Выполнять каждый пункт!
 
