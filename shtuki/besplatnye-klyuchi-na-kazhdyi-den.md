@@ -1,7 +1,30 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # 🔑 Бесплатные ключи на каждый день
 
 {% hint style="success" %}
-Бесплатные ключи теперь находятся здесь - [https://go.kvn-wiki.com](https://go.kvn-wiki.com/admin)
+Бесплатные ключи теперь находятся здесь - [https://go.kvn-wiki.com](https://go.kvn-wiki.com/)
 {% endhint %}
 
 {% hint style="info" %}
